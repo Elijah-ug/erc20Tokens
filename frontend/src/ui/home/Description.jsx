@@ -8,7 +8,7 @@ import {
 
 export default function Description() {
   return (
-    <Card className='w-full max-w-sm bg-gray-600 text-white'>
+    <Card className='w-full max-w-sm bg-gray-700 text-gray-300 border-none transition-transform duration-300 hover:scale-105 ease-in-out'>
       <CardHeader>
         <CardTitle>AfroBlocks Simple Description</CardTitle>
       </CardHeader>

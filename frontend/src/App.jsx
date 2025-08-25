@@ -14,7 +14,7 @@ function App() {
   const [count, setCount] = useState(0);
 
   return (
-    <div className='flex flex-col min-h-screen '>
+    <div className='flex flex-col min-h-screen bg-gray-800 text-gray-300'>
       <div className='flex-grow'>
         <NavBar />
         <Routes>
