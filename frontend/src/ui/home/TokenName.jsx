@@ -5,7 +5,6 @@ import { useDispatch, useSelector } from 'react-redux';
 
 export default function TokenName() {
   const dispatch = useDispatch();
-  const { data, loading, error } = useSelector(state => state.token);
   // console.log(data);
   useEffect(() => {
     dispatch(getTokenName());

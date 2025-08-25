@@ -4,7 +4,6 @@ import './App.css';
 import { Route, Routes } from 'react-router-dom';
 import Home from './ui/home/Home';
 import NavBar from './ui/navigation/NavBar';
-import Main from './ui/main/Main';
 import Footer from './ui/footer/Footer';
 import { ToastContainer } from 'react-toastify';
 import Dashboard from './ui/main/Dashboard';
@@ -19,9 +18,6 @@ function App() {
         <NavBar />
         <Routes>
           <Route path='/' element={<Home />} />
-          <Route path='main' element={<Main />}>
-            {/* children */}
-          </Route>
           <Route path='dashboard' element={<Dashboard />} />
         </Routes>
       </div>

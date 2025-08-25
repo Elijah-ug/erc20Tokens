@@ -39,8 +39,8 @@ export function Transfer() {
       setTakenValue({to: "", amount: ""})
   };
   return (
-    <div className='px-10 py-10'>
-      <Card className='w-full max-w-sm bg-gray-700 border-none text-gray-300 transition-transform duration-300 hover:scale-102 ease-in-out'>
+    <div className=''>
+      <Card className=' bg-gray-700 border-none text-gray-300 transition-transform duration-300 hover:scale-102 ease-in-out'>
         <CardHeader>
           <CardTitle>Send AfroBlocks Tokens</CardTitle>
         </CardHeader>
@@ -63,9 +63,7 @@ export function Transfer() {
                 <Label htmlFor='amount'>Amount</Label>
                 <Input
                   value={takenValue.amount}
-                  onChange={e =>
-                    setTakenValue(prev => ({ ...prev, amount: e.target.value }))
-                  }
+                  onChange={e => setTakenValue(prev => ({ ...prev, amount: e.target.value }))}
                   id='amount'
                   type='number'
                   required
